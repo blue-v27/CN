@@ -1,0 +1,19 @@
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: true
+      dhcp6: false
+
+    enp0s8:
+      dhcp4: no
+      addresses:
+        - 192.168.10.1/24
+        - fd00:10::1/64
+
+    enp0s9:
+      dhcp4: no
+      addresses:
+        - 192.168.20.1/24
+        - fd00:20::1/64
